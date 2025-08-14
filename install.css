@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: #0f172a; background: #f8fafc; }
+.container { max-width: 680px; margin: 40px auto; padding: 24px; background: white; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+.logo { width: 72px; height: 72px; border-radius: 16px; display: block; margin: 0 auto 12px; }
+h1 { text-align: center; margin: 8px 0 16px; }
+p { text-align: center; margin: 0 0 20px; }
+#installBtn { display: block; width: 100%; padding: 14px 16px; border-radius: 12px; border: 0; font-weight: 700; background: #0f172a; color: white; cursor: pointer; }
+#installBtn[disabled] { opacity: 0.4; cursor: not-allowed; }
+.instructions { margin-top: 28px; }
+.instructions h2 { margin-top: 24px; font-size: 18px; }
+.instructions ol { margin: 8px 0 0 18px; }
